@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ApplyTrack — Job Application Tracker
 
 A full-stack job application tracking app built with React, Vite, Express, MongoDB and JWT authentication. It helps a job seeker save opportunities, monitor application stages, and manage follow-up information in one dashboard.
@@ -80,3 +81,7 @@ All job routes require `Authorization: Bearer <token>`.
 
 ## License
 MIT — see `LICENSE`.
+=======
+# job-application-tracker
+A Job Application Tracker built with the MERN stack to help users manage job applications, track application statuses, monitor interviews, and organize job opportunities through a simple and responsive dashboard.
+>>>>>>> 37045b60a11e9e9bec963c47878baf55b369eca0
